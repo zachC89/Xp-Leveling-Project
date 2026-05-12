@@ -1,7 +1,7 @@
 player_level = 1
 player_xp = 0
 xp_per_level = 100
-#changed max_hp --> player_max_hp
+
 player_max_hp = player_level * 25
 player_hp = player_max_hp
 resting = False
